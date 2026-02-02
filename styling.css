@@ -1,0 +1,533 @@
+/* Generell styling */
+/* Här är styling på element som finns på flera olika HTML */
+/* sidor */
+
+/* Fade in animation på alla HTML sidor så att det blir */
+/* en smooth byte mellan sidorna. Animationen varar 1 sekund */
+body{
+    animation-name:byte;
+    animation-duration:1s;
+}
+
+/* Fade in animationen */
+@keyframes byte{
+    0% {opacity:0}
+    100% {opacity:1}
+}
+
+/* Styling på titeln som finns på topen av varje sida */
+#title{
+    text-align:center;
+    text-decoration:underline;
+    font-size:96px;
+    margin:20px 0px 10px 0px;
+}
+
+/* Styling på knappen som tar arbetsgivare till formulär */
+/* för att kontakta mig */
+.contactmebutton{
+    text-decoration:none;
+    color:black;
+    background-color:#D9D9D9;
+    border:solid 2px black;
+    font-size:32px;
+    padding:12px;
+    position:absolute;
+    right:4%;
+    top:6%;
+    margin:0px;
+    transition:1s;
+}
+
+/* När man har musen över knappen så blir backgrundsfärgen mörkare */
+.contactmebutton:hover{
+    background-color:#c9c9c9;
+}
+
+/* Styling på diven som innehåller navigeringen på toppen av sidorna */
+#menu{
+    display:flex;
+    align-items:center;
+    justify-content:space-around;
+    width:60%;
+    position:relative;
+    left:20%;
+}
+
+/* Styling på de olika länkarna som navigerar användaren */
+/* Mellan sidorna */
+.menuitem{
+    font-size:36px;
+    margin:0px;
+    text-decoration:none;
+    color:black;
+    transition:1.5s;
+}
+
+/* När man har musen över länkarna til sidorna så förändras */
+/* storleken med faktorn 1.1/10% större */
+.menuitem:hover{
+    transform:scale(1.1)
+}
+
+/* Styling av länk på vars sidan man redan är på. */
+/* Ger backgrundsfärg så man vet vart man är  */
+#onthis{
+    background-color:#c9d7b0;
+    border-radius:20px;
+    padding:3px 15px 3px 15px;
+    border:solid 1px black;
+}
+
+/* Styling på horisontell linje som avgränsar */
+/* navigeringen från själva sidan */
+hr{
+    width:97%;
+    height:3px;
+    background-color:black;
+    border:0px;
+}
+
+/* Styling av diven som finns på botten av sidorna */
+#copyright{
+    width:100%;
+    height:200px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background-color:#FFDD00;
+    border-top:solid black 5px;
+    border-bottom:solid black 5px;
+}
+
+/* Styling av texten i diven på botten av sidorna. */
+/* Visar copyright för sidan */
+#copyrighttext{
+    font-size:40px;
+}
+
+
+/* Index styling */
+/* Här är styling som finns enbart på start sidan */
+
+/* Styling på bodyn av start sidan */
+#indexbody{
+    margin:0px;
+    background-image:linear-gradient(to right, #FFFFFF, #FACA62 );
+}
+
+/* Styling på beskrivningen av start sidan */
+#indexinfo{
+    font-size:24px;
+    width:86%;
+    position:relative;
+    left:7%;
+}
+
+/* Styling på introduktionen av info angående varje sida */
+#infointroduction{
+    text-decoration:underline;
+    position:relative;
+    left:19%;
+    width:400px;
+    text-shadow:0px 10px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* Styling på diven som innehåller beskrivning av varje sida */
+/* Har även en knapp som leder en till den sidan */
+.info{
+    box-sizing:border-box;
+    display:flex;
+    flex-flow:column wrap;
+    justify-content:space-around;
+    align-items:flex-start;
+    padding:20px;
+    background-color:rgb(235, 233, 233);
+    border-radius:15px;
+    width:62.5%;
+    height:200px;
+    position:relative;
+    left:18.75%;
+    box-shadow:8px 4px 20px rgba(0, 0, 0, 0.25);
+    margin-bottom:50px;
+}
+
+/* Styling på titeln av beskrivningen angående en sida */
+.infotitle{
+    text-decoration:underline;
+    font-size:36px;
+    margin:0px;
+}
+
+/* Styling på beskrivningen av sidorna */
+.infodescription{
+    font-size:24px;
+    margin:0px;
+}
+
+/* Styling på knappen som leder en från sidans beskrivning */
+/* till den sidan */
+.infobuttontext{
+    color:red;
+    text-decoration:none;
+    background-color:#D9D9D9;
+    padding:4.5px 10px 4.5px 10px;
+    margin:0px;
+}
+
+/* Styling på transitionen av knappen som tar en från sidans */
+/* beskrivning till sidan (knappens styling finns ovanför) */
+.infobuttontext span{
+  display: inline-block;
+  position: relative;
+  transition: 0.5s;
+}
+
+/* Styling på transitionen av knappen som tar en från sidans */
+/* beskrivning till sidan (knappens styling finns ovanför) */
+.infobuttontext span:after{
+  content: '\00bb';
+  position: absolute;
+  opacity: 0;
+  right: -20px;
+  transition: 0.5s;
+}
+
+/* Styling på transitionen av knappen som tar en från sidans */
+/* beskrivning till sidan (knappens styling finns ovanför) */
+.infobuttontext:hover span{
+  padding-right: 20px;
+}
+
+/* Styling på transitionen av knappen som tar en från sidans */
+/* beskrivning till sidan (knappens styling finns ovanför) */
+.infobuttontext:hover span:after {
+  opacity: 1;
+  right: 0;
+}
+
+/* Styling på sista beskrivnings diven. Anledningen är att */
+/* skapa mellanrum mellan sidans innehåll och copyright */
+#infobottom{
+    margin-bottom:220px;
+}
+
+
+/* Om mig styling */
+/* Här är styling på element som finns endast på om mig sidan */
+
+/* Styling på om mig bodyn */
+#mebody{
+    margin:0px;
+    background-image:linear-gradient(to bottom, #72EFFF, #9045FF);
+}
+
+/* Styling på bild av mitt ansikte */
+#portrait{
+    position:absolute;
+    right:4%;
+    top:50%   
+}
+
+/* Styling på text som kommer under bilden på mig */
+#portraitdescription{
+    font-size:24px;
+    position:absolute;
+    right:15%;
+    top:143%
+}
+
+/* Styling på titlen som visar vad texten handlar om */
+.meinfotitle{
+    font-size:40px;
+    text-decoration:underline;
+    margin:80px 0px 20px 8%;
+}
+
+/* Styling på texten som beskriver mig */
+.meinfo{
+    font-size:24px;
+    background-color:rgba(208, 208, 208, 0.4);
+    border:solid 1px black;
+    width:56%;
+    padding:20px;
+    margin:0px 10px 20px 8%;
+    max-width:50%;
+}
+
+/* Styling på texten på botten av sidan. Skapa mellanrum */
+/* mellan sidans innehåll och copyright */
+#meinfobottom{
+    margin-bottom:220px;
+}
+
+
+/* Skola styling */
+/* Här finns styling på element som finns på skola sidan */
+
+/* Styling på skola bodyn */
+#schoolbody{
+    margin:0px;
+    background-image:linear-gradient(to bottom, #FFAB60, #B2AB27);
+}
+
+/* Styling på en typ av div som har information om min utbildning */
+.schoolinfodiv1{
+    display:flex;
+    flex-flow:column wrap;
+    margin:60px 40px 200px 40px;
+}
+
+/* Styling på den andra typen av div som har information */
+/* om min utbildning */
+.schoolinfodiv2{
+    display:flex;
+    flex-flow:column wrap;
+    align-items:flex-end;
+    margin:60px 40px 200px 40px;
+}
+
+/* Styling på texten som finns brevid bilderna. Så att */
+/* texten och bilderna kan få plats brevid varandra */
+#wider{
+    width:80%
+}
+
+/* Styling på titeln över varje texte angående min utbildning */
+.schoolinfotitle{
+    font-size:40px;
+    text-decoration:underline;
+    margin:0px 0px 10px 0px;
+}
+
+/* Styling på en typ av text som beskriver olika delar om min */
+/* utbildning */
+.schoolinfo1{
+    font-size:24px;
+    width:56%;
+    margin:0px;
+}
+
+/* Styling på den andra typen av text som beskriver olika */
+/* delar om min utbildning */
+.schoolinfo2{
+    font-size:24px;
+    width:56%;
+    margin:0px;
+    text-align:right;
+}
+
+#schoolinfo1observation{
+    color:red;
+    text-decoration:underline;
+    font-weight:bold;
+}
+
+/* Styling på bilderna av mina skolor */
+.school{
+    float:right;
+    margin-top:100px;
+    margin-right:15px;
+    border:solid 3px black
+}
+
+/* Styling på texten under bilderna */
+.schooltext{
+    position:absolute;
+    right:7.5%;
+    top:85%;
+}
+
+/* Styling på en av texterna under bilderna så att */
+/* den placeras korrekt under den ena bilden */
+#furtheraway{
+    right:24.5% 
+}
+
+/* Styling på bilden närmast kanten av sidan */
+#edge{
+    margin-right:50px;
+}
+
+/* Styling på tabellen som innehåller mina betyg */
+table{
+    display:block;
+    border:0px;
+    border-collapse:collapse;
+    margin-top:10px;
+}
+
+/* Styling på tabellrader-, header och data i tabbelen */
+tr, th, td{
+    border:solid 2px black;
+    padding:2px 10px 2px 10px;
+}
+
+/* Mer styling på tabelheader och data */
+td, th{
+    text-align:center;
+    font-size:24px;
+}
+
+/* Styling på den diven som finns längst ner på sidan. */
+/* Skapa mellanrum mellan innehållet och copyright */
+#schoolinfobottom{
+    margin-bottom:220px;
+}
+
+
+/* Fritidsintressen styling */
+/* Här finns styling på elemtn som finns på fritidsintressen sidan */
+#freetimebody{
+    background-image:linear-gradient(to bottom, #6B6B6B, #FF0000);
+    margin:0px;
+    padding:0px;
+}
+
+/* Styling på den div som ordnar de tre mindre divarna */
+#freetimediv{
+    display:flex;
+    justify-content:space-around;
+}
+
+/* Styling på divarna som innehåller information angående */
+/* min fritid */
+.freetime{
+    background-image:linear-gradient(to bottom, #FFE0E0, #FF0000);
+    display:flex;
+    flex-flow:column wrap;
+    padding:10px;
+    align-items:center;
+    text-align:center;
+    width:320px;
+    border:solid 5px black;
+    border-radius:30px; 
+    margin:60px 0px 220px 0px;
+}
+
+/* Styling på titeln i varje div som beskriver mina intressen */
+.freetimetitle{
+    font-size:48px;
+    text-decoration:underline;
+    white-space:nowrap;
+    font-weight:lighter;
+}
+
+/* Styling på texten som beskriver mine fritidsintresesen */
+.freetimeinfo{
+    font-size:24px;
+}
+
+/* Styling på bilderna som symboliserar mine intressen */
+.freetimeimage{
+    margin-bottom:20px;
+    border-radius:15px;
+}
+
+/* Styling på en av bilderna som finns högst upp i sin div */
+#freetimeimagetop1{
+    margin-top:60px;
+}
+
+/* Styling på en annan av bilderna som finns högst upp i sin div */
+#freetimeimagetop2{
+    margin-top:30px;
+}
+
+
+/* Kontakta mig styling */
+/* Här finns styling på element som finns på denna sidan */
+
+/* Styling på kontakta mig bodyn */
+#contactmebody{
+    background-image:linear-gradient(to bottom, #FF9090 53%, #5C5858);
+    margin:0px;
+}
+
+/* Styling på knappen som tar användaren till baka till början */
+/* från kontakta mig sidan */
+#backindexbutton{
+    text-decoration:none;
+    color:black;
+    background-color:#D9D9D9;
+    border:solid 2px black;
+    font-size:32px;
+    padding:12px;
+    position:absolute;
+    left:4%;
+    top:6%;
+    margin:0px;    
+}
+
+/* Styling på den stora diven som placerar de mindre divarna rätt */
+#contactmebigdiv{
+    display:flex;
+    justify-content:space-around;
+}
+
+/* Styling på de mindre divar som innehåller formulär och information */
+.contactmediv{
+    display:flex;
+    flex-flow:column wrap;
+    margin:15px 0px 100px 0px;
+}
+
+/* Styling på titeln som inleder varje mindre div */
+.contactmetitle{
+    font-size:24px;
+    text-decoration:underline;
+}
+
+/* Styling på etiketen av varje formulär input */
+.contactmeform{
+    font-size:32px;
+}
+
+/* Styling på varje input i formuläret */
+.contactme{
+    margin-bottom:20px;
+    background-color:#D9D9D9;
+    border:solid 1.5px black;
+    max-width:80%
+}
+
+/* Styling på textarean som finns i botten av formuläret */
+#comment{
+    margin-bottom:20px;
+    background-color:#D9D9D9;
+    border:solid 1.5px black;
+}
+
+/* Styling på knappen som ska lämna in fonrulär svaren */
+#submit{
+    width:80px;
+    margin:0px;
+}
+
+/* Styling på diven som innehåller min kontakt information */
+#contactmeinfo{
+    background-color:#D9D9D9;
+    border:solid 1.5px black;
+    padding:10px;
+    max-height:51%;
+    margin-top:20px;
+}
+
+/* Styling på titeln i toppen av den diven som har kontakt informationen */
+#contactmeinfotitletop{
+    margin-top:0px;
+}
+
+/* Styling på titlarna i diven med kontakt informationen */
+.contactmeinfotitle{
+    font-size:28px;
+    text-decoration:underline;
+    font-weight:normal;
+    margin-bottom:0px;
+}
+
+/* Styling på texten som har kontakt informationen */
+.contactmeinfotext{
+    font-size:24px;
+    margin:0px 20px 0px 0px;
+}
